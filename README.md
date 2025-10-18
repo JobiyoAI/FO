@@ -1,0 +1,2 @@
+# FO
+Fonaments d'ordenadors
